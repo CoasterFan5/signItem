@@ -1,0 +1,4 @@
+# Sign Item
+
+# This is the lore that will appear on the item when signed.
+lore: "&7Signed By: &6%player_name%"

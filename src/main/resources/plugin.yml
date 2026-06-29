@@ -1,0 +1,11 @@
+name: SignItem
+version: 1.0
+main: com.coasterfan5.SignItem.SignItem
+depend: ["PlaceholderAPI"]
+api-version: 1.13
+
+commands:
+  signItem:
+    description: "Sign the item you are holding"
+    usage: "/signItem"
+    permission: signItem.sign
